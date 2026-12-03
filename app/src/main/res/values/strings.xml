@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Kosci_Mobilka</string>
+    <string name="title_text">Gra w kości. Autor 00000000000</string>
+    <string name="roll_button_text">RZUĆ KOŚĆMI</string>
+    <string name="reset_button_text">RESETUJ WYNIK</string>
+    <string name="roll_result_format">Wynik tego losowania: %1$d</string>
+    <string name="game_result_format">Wynik gry: %1$d</string>
+    <string name="initial_roll_result">Wynik tego losowania: 0</string>
+    <string name="initial_game_result">Wynik gry: 0</string>
+    <string name="dice_1_desc">Kość 1</string>
+    <string name="dice_2_desc">Kość 2</string>
+    <string name="dice_3_desc">Kość 3</string>
+    <string name="dice_4_desc">Kość 4</string>
+    <string name="dice_5_desc">Kość 5</string>
+</resources>
